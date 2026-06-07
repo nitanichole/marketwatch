@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+marketwatch.db
+marketwatch.db-shm
+marketwatch.db-wal
+exports/
+.DS_Store
